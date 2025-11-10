@@ -7,7 +7,7 @@
 // HTTPS
 git clone https://gitlab.com/jordanlefortdev/react-101.git
 // SSH
-git@gitlab.com:jordanlefortdev/react-101.git
+git clone git@gitlab.com:jordanlefortdev/react-101.git
 ```
 
 ### Install deps:
