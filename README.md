@@ -5,9 +5,9 @@
 
 ```bash
 // HTTPS
-git clone https://gitlab.com/jordanlefortdev/react-101.git
+git clone https://gitlab.com/jordanlefortdev/nextjs-101.git
 // SSH
-git clone git@gitlab.com:jordanlefortdev/react-101.git
+git clone git@gitlab.com:jordanlefortdev/nextjs-101.git
 ```
 
 ### Install deps:
