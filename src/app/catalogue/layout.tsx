@@ -9,11 +9,11 @@ export default function DashboardLayout({
 
   return (
     <div>
-      {categories.map(c => (
+      {/* {categories.map(c => (
         <li>
           <Link href={`/catalogue/${c}`}>{c}</Link>
         </li>
-      ))}
+      ))} */}
       {children}
     </div>
   )
